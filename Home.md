@@ -450,14 +450,35 @@ NieR:Automata Ver1.1a
 鬼滅の刃  
 機動戦士ガンダム 水星の魔女  
 魔法使いの嫁  
-この素晴らしい世界に爆焔を!  
-  
-  
+    
+2024春  
+highspeed étoile[_](https://twitter.com/Digital_No_gada/status/1777698542041350641)  
+블루아카[_](https://twitter.com/Digital_No_gada/status/1777677278883016716)  
+밤해파리[_](https://twitter.com/Digital_No_gada/status/1779060838986649850)  
+샤니마스[_](https://twitter.com/Digital_No_gada/status/1779036133114204473)  
+유루캠 3기[_](https://twitter.com/Digital_No_gada/status/1778780856800391306)  
+뱅브레이번[_](https://twitter.com/Digital_No_gada/status/1748667241246212245)  
+魔法少女にあこがれて[_](https://twitter.com/Digital_No_gada/status/1749030566547354109)  
+
+
+2024夏  
+천수의 사쿠나히메[_](https://x.com/Digital_No_gada/status/1816474146869788902)  
+시카노코[_](https://x.com/Digital_No_gada/status/1814595268538736749)  
+逃げ上手[_](https://x.com/Digital_No_gada/status/1813158777870270743)  
+
+
+2025冬  
+아쿠에리온[_](https://x.com/Digital_No_gada/status/1880969076195176449)  
+길드 접수원[_](https://x.com/Digital_No_gada/status/1880600250551013406)  
+악영영애 아저씨[_](https://x.com/Digital_No_gada/status/1879528176021545418)  
+메달리스트[_](https://x.com/Digital_No_gada/status/1878796533199728832)  
+이세계 전대 레드[_](https://x.com/Digital_No_gada/status/1879514716411945403)  
+
 2025春  
-mono  
-日々は過ぎれど飯うまし 흘러가는 나날, 밥은 맛있어  
-機動戦士Gundam GQuuuuuuX  
-ウマ娘 シンデレラグレイ 우마무스메 신데렐라 그레이  
+mono[_](https://x.com/Digital_No_gada/status/1911071962602020896)  
+日々は過ぎれど飯うまし 흘러가는 나날, 밥은 맛있어[_](https://x.com/Digital_No_gada/status/1911070854538055765)  
+機動戦士Gundam GQuuuuuuX[_](https://x.com/Digital_No_gada/status/1909629754900459806)  
+ウマ娘 シンデレラグレイ 우마무스메 신데렐라 그레이[_](https://x.com/Digital_No_gada/status/1911026589347062031)  
 
 2025夏  
 瑠璃の宝石[_](https://x.com/Digital_No_gada/status/1944350506056355900)
