@@ -475,7 +475,7 @@ NieR:Automata Ver1.1a
 - 이세계 전대 레드[_](https://x.com/Digital_No_gada/status/1879514716411945403)
 
 # 2025春  
-- mono[_](https://x.com/Digital_No_gada/status/191107196260# 2020896)
+- mono[_](https://x.com/Digital_No_gada/status/1911071962602020896)
 - 日々は過ぎれど飯うまし 흘러가는 나날, 밥은 맛있어[_](https://x.com/Digital_No_gada/status/1911070854538055765)
 - 機動戦士Gundam GQuuuuuuX[_](https://x.com/Digital_No_gada/status/1909629754900459806)
 - ウマ娘 シンデレラグレイ 우마무스메 신데렐라 그레이[_](https://x.com/Digital_No_gada/status/1911026589347062031)
