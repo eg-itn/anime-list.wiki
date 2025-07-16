@@ -237,7 +237,7 @@ Dies Irae
 （★）3月のライオン 第２シリーズ  
   
   
-2018年冬  
+# 2018年冬  
 オーバーロードⅡ  
 Fete/EXTRA Last Encore  
 恋は雨上がりのように  
@@ -251,7 +251,7 @@ Fete/EXTRA Last Encore
 ダーリン・イン・ザ・フランキス  
 衛宮さんちの今日のごはん  
   
-2018年春  
+# 2018年春  
 ペルソナ５  
 あまんちゅ！～あどばんす～  
 シュタインズ・ゲート ゼロ  
@@ -262,7 +262,7 @@ Fete/EXTRA Last Encore
 鬼灯の冷徹  
 食戟のソーマ餐ノ皿  
   
-2018年夏  
+# 2018年夏  
 中間管理録トネガワ  
 はねバド  
 ちおちゃんの通学路  
@@ -270,7 +270,7 @@ Fete/EXTRA Last Encore
 バキ  
 すのはら荘の管理人さん  
   
-2018年秋  
+# 2018年秋  
 SSSS.GRIDMAN  
 青春ブタ野郎はバニーガール先輩の夢を見ない  
 ゴブリンスレイヤー  
@@ -284,7 +284,7 @@ RELEASE THE SPYCE
 うちのメイドがウザすぎる！  
 ゴールデンカムイ  
   
-2019年冬  
+# 2019年冬  
 ブギーポップは笑わない  
 どろろ  
 上野さんは不器用  
@@ -299,7 +299,7 @@ CIRCLET PRINCESS
 ケムリクサ  
 マナリアフレンズ  
   
-2019年春  
+# 2019年春  
 続・終物語  
 超可動ガール1/6  
 みだらな青ちゃんは勉強ができない  
@@ -309,14 +309,14 @@ CIRCLET PRINCESS
 一人ぼっちの〇〇生活  
 みるタイツ  
   
-2019年夏  
+# 2019年夏  
 女子高生の無駄使い  
 手品先輩  
 ダンベル何キロ持てる？  
 ロード・エルメロイⅡ世の事件簿  
 からかい上手の高木さん２  
   
-2019年秋  
+# 2019年秋  
 FGO  
 俺を好きなのはお前だけかよ  
 慎重勇者  
@@ -324,7 +324,7 @@ FGO
 旗揚！けものみち  
   
   
-2020年冬  
+# 2020年冬  
 マギアレコード 魔法少女まどか☆マギカ外伝  
 ネコぱら  
 へやキャン  
@@ -333,7 +333,7 @@ FGO
 とある科学の超電磁砲  
   
   
-2020年春  
+# 2020年春  
 食戟のソーマ  
 かぐや様は告らせたい  
 つぐもも  
@@ -345,7 +345,7 @@ BNA
 ULTRAMAN  
   
   
-2020年夏  
+# 2020年夏  
 食戟のソーマ 豪ノ皿  
 バキ  
 ド級編隊エグゼロス  
@@ -357,7 +357,7 @@ RE:ゼロから始める異世界生活 第2期
 モンスター娘のお医者さん  
   
   
-2020年秋  
+# 2020年秋  
 魔女の旅々  
 ダンジョンに出会いを求めるのは間違っているだろうかⅢ  
 トニカクカワイイ  
@@ -373,7 +373,7 @@ RE:ゼロから始める異世界生活 第2期
 呪術廻戦  
   
   
-2021年冬  
+# 2021年冬  
 Re:ゼロから始める異世界生活  
 ゆるキャン△ SEASON2  
 のんのんびより のんすとっぷ  
@@ -383,13 +383,13 @@ Re:ゼロから始める異世界生活
 ホリミヤ  
   
   
-2021年春  
+# 2021年春  
 ゾンビランドサガR  
 ゴジラ S.P  
 SSSS.DYNAZENON  
   
   
-2021年夏  
+# 2021年夏  
 (★)ピーチボーイリバーサイド  
 (★)乙女ゲームの破滅フラグしかない悪役令嬢に転生してしまった…X  
 (★)カノジョも彼女  
@@ -402,12 +402,12 @@ SSSS.DYNAZENON
 ジャヒー様はくじけない！  
 マギアレコード 魔法少女まどか☆マギカ外伝 Season2  
   
-2021年秋  
+# 2021年秋  
 ウルトラマントリガー  
 古見さんは、コミュ障です。  
 先輩がうざい後輩の話  
   
-2022年冬  
+# 2022年冬  
 ジョジョの奇妙な冒険第6部  
 その着せ替え人形は恋をする  
 怪人開発部の黒井津さん  
@@ -415,7 +415,7 @@ SSSS.DYNAZENON
 プリンセスコネクト！ReDive Season2  
 錆喰いビスコ  
   
-2022年春  
+# 2022年春  
 群青のファンファーレ  
 乙女ゲー世界はーモブに厳しい世界です  
 パリピ孔明  
@@ -426,7 +426,7 @@ SSSS.DYNAZENON
 SPY X FAMILY  
 (ULTRAMAN SESON2)  
   
-2022年夏  
+# 2022年夏  
 異世界おじさん  
 うたわれるもの 二人の白皇  
 OVEDRLORD Ⅳ  
@@ -434,53 +434,56 @@ OVEDRLORD Ⅳ
 風都探偵  
 はたらく？  
   
-2022年秋  
+# 2022年秋  
 機動戦士ガンダム 水星の魔女  
 チェンソーマン  
 BLEACH　千年血戦篇  
 ゴールデンカムイ4期  
   
   
-2023年冬  
+# 2023年冬  
 便利屋斎藤さん、異世界に行く  
 お兄ちゃんはおしまい！  
 NieR:Automata Ver1.1a  
   
-2023年春  
+# 2023年春  
 鬼滅の刃  
 機動戦士ガンダム 水星の魔女  
 魔法使いの嫁  
     
-2024春  
-highspeed étoile[_](https://twitter.com/Digital_No_gada/status/1777698542041350641)  
-블루아카[_](https://twitter.com/Digital_No_gada/status/1777677278883016716)  
-밤해파리[_](https://twitter.com/Digital_No_gada/status/1779060838986649850)  
-샤니마스[_](https://twitter.com/Digital_No_gada/status/1779036133114204473)  
-유루캠 3기[_](https://twitter.com/Digital_No_gada/status/1778780856800391306)  
-뱅브레이번[_](https://twitter.com/Digital_No_gada/status/1748667241246212245)  
-魔法少女にあこがれて[_](https://twitter.com/Digital_No_gada/status/1749030566547354109)  
+# 2024春  
+- highspeed étoile[_](https://twitter.com/Digital_No_gada/status/1777698542041350641)
+- 블루아카[_](https://twitter.com/Digital_No_gada/status/1777677278883016716)
+- 밤해파리[_](https://twitter.com/Digital_No_gada/status/1779060838986649850)
+- 샤니마스[_](https://twitter.com/Digital_No_gada/status/1779036133114204473)
+- 유루캠 3기[_](https://twitter.com/Digital_No_gada/status/1778780856800391306)
+- 뱅브레이번[_](https://twitter.com/Digital_No_gada/status/1748667241246212245)
+- 魔法少女にあこがれて[_](https://twitter.com/Digital_No_gada/status/1749030566547354109)
 
 
-2024夏  
-천수의 사쿠나히메[_](https://x.com/Digital_No_gada/status/1816474146869788902)  
-시카노코[_](https://x.com/Digital_No_gada/status/1814595268538736749)  
-逃げ上手[_](https://x.com/Digital_No_gada/status/1813158777870270743)  
+# 2024夏  
+- 천수의 사쿠나히메[_](https://x.com/Digital_No_gada/status/1816474146869788902)
+- 시카노코[_](https://x.com/Digital_No_gada/status/1814595268538736749)
+- 逃げ上手[_](https://x.com/Digital_No_gada/status/1813158777870270743)
 
 
-2025冬  
-아쿠에리온[_](https://x.com/Digital_No_gada/status/1880969076195176449)  
-길드 접수원[_](https://x.com/Digital_No_gada/status/1880600250551013406)  
-악영영애 아저씨[_](https://x.com/Digital_No_gada/status/1879528176021545418)  
-메달리스트[_](https://x.com/Digital_No_gada/status/1878796533199728832)  
-이세계 전대 레드[_](https://x.com/Digital_No_gada/status/1879514716411945403)  
+# 2025冬  
+- 아쿠에리온[_](https://x.com/Digital_No_gada/status/1880969076195176449)
+- 길드 접수원[_](https://x.com/Digital_No_gada/status/1880600250551013406)
+- 악영영애 아저씨[_](https://x.com/Digital_No_gada/status/1879528176021545418)
+- 메달리스트[_](https://x.com/Digital_No_gada/status/1878796533199728832)
+- 이세계 전대 레드[_](https://x.com/Digital_No_gada/status/1879514716411945403)
 
-2025春  
-mono[_](https://x.com/Digital_No_gada/status/1911071962602020896)  
-日々は過ぎれど飯うまし 흘러가는 나날, 밥은 맛있어[_](https://x.com/Digital_No_gada/status/1911070854538055765)  
-機動戦士Gundam GQuuuuuuX[_](https://x.com/Digital_No_gada/status/1909629754900459806)  
-ウマ娘 シンデレラグレイ 우마무스메 신데렐라 그레이[_](https://x.com/Digital_No_gada/status/1911026589347062031)  
+# 2025春  
+- mono[_](https://x.com/Digital_No_gada/status/191107196260# 2020896)
+- 日々は過ぎれど飯うまし 흘러가는 나날, 밥은 맛있어[_](https://x.com/Digital_No_gada/status/1911070854538055765)
+- 機動戦士Gundam GQuuuuuuX[_](https://x.com/Digital_No_gada/status/1909629754900459806)
+- ウマ娘 シンデレラグレイ 우마무스메 신데렐라 그레이[_](https://x.com/Digital_No_gada/status/1911026589347062031)
 
-2025夏  
-瑠璃の宝石[_](https://x.com/Digital_No_gada/status/1944350506056355900)  
-青春ブタ野郎はサンタクロースの夢を見ない  청춘돼지3기[_](https://x.com/Digital_No_gada/status/1944733362461233482)  
-ばっどがーる 배드걸[_](https://x.com/Digital_No_gada/status/1945128340270002632)  
+# 2025夏  
+- 瑠璃の宝石 루리의 보석[_](https://x.com/Digital_No_gada/status/1944350506056355900)
+- 青春ブタ野郎はサンタクロースの夢を見ない  청춘돼지3기[_](https://x.com/Digital_No_gada/status/1944733362461233482)
+- ばっどがーる 배드걸[_](https://x.com/Digital_No_gada/status/1945128340270002632)
+- ダンダダン 단다단2기
+- その着せ替え人形は恋をする Season 2 비스크돌 2기
+- フードコートで、また明日。 푸드코트에서, 내일 또 봐.[_](https://x.com/Digital_No_gada/status/1945457276430762205)
