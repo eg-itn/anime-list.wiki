@@ -487,3 +487,4 @@ NieR:Automata Ver1.1a
 - ダンダダン 단다단2기
 - その着せ替え人形は恋をする Season 2 비스크돌 2기
 - フードコートで、また明日。 푸드코트에서, 내일 또 봐.[_](https://x.com/Digital_No_gada/status/1945457276430762205)
+- New PANTY ＆ STOCKING with GARTERBELT[_](https://x.com/Digital_No_gada/status/1945805711654658431)
