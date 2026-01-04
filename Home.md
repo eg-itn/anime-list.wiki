@@ -235,7 +235,7 @@ Dies Irae
 （★）干物妹！埋まるちゃんR  
 僕の彼女がマジメすぎるしょびっちな件  
 （★）3月のライオン 第２シリーズ  
-  
+ぼっち・ざ・ろっく! 봇치 더 록  
   
 # 2018年冬  
 オーバーロードⅡ  
@@ -485,6 +485,13 @@ NieR:Automata Ver1.1a
 - 青春ブタ野郎はサンタクロースの夢を見ない  청춘돼지3기[_](https://x.com/Digital_No_gada/status/1944733362461233482)
 - ばっどがーる 배드걸[_](https://x.com/Digital_No_gada/status/1945128340270002632)
 - ダンダダン 단다단2기
-- その着せ替え人形は恋をする Season 2 비스크돌 2기
+- ~~その着せ替え人形は恋をする Season 2 비스크돌 2기~~
 - フードコートで、また明日。 푸드코트에서, 내일 또 봐.[_](https://x.com/Digital_No_gada/status/1945457276430762205)
 - New PANTY ＆ STOCKING with GARTERBELT[_](https://x.com/Digital_No_gada/status/1945805711654658431)
+
+# 2025夏  
+- Fate/strange Fake
+- MFゴースト MF고스트
+- 呪術廻戦「死滅回游 前編」주술회전 3기
+- 葬送のフリーレン2期 장송의 프리렌 2기
+- メダリスト2期 메달리스트 2기
