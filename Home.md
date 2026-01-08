@@ -491,7 +491,7 @@ NieR:Automata Ver1.1a
 
 # 2025夏  
 - Fate/strange Fake
-- MFゴースト MF고스트
+- MFゴースト MF고스트[_](https://x.com/Digital_No_gada/status/2009251170070499580)
 - 呪術廻戦「死滅回游 前編」주술회전 3기
 - 葬送のフリーレン2期 장송의 프리렌 2기
 - メダリスト2期 메달리스트 2기
