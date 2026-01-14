@@ -490,7 +490,7 @@ NieR:Automata Ver1.1a
 - New PANTY ＆ STOCKING with GARTERBELT[_](https://x.com/Digital_No_gada/status/1945805711654658431)
 
 # 2025夏  
-- Fate/strange Fake
+- Fate/strange Fake[_](https://x.com/Digital_No_gada/status/2009250206114595048)
 - MFゴースト MF고스트[_](https://x.com/Digital_No_gada/status/2009251170070499580)
 - 呪術廻戦「死滅回游 前編」주술회전 3기
 - 葬送のフリーレン2期 장송의 프리렌 2기
