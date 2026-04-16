@@ -489,9 +489,16 @@ NieR:Automata Ver1.1a
 - フードコートで、また明日。 푸드코트에서, 내일 또 봐.[_](https://x.com/Digital_No_gada/status/1945457276430762205)
 - New PANTY ＆ STOCKING with GARTERBELT[_](https://x.com/Digital_No_gada/status/1945805711654658431)
 
-# 2025夏  
+# 2026冬  
 - Fate/strange Fake[_](https://x.com/Digital_No_gada/status/2009250206114595048)
 - MFゴースト MF고스트[_](https://x.com/Digital_No_gada/status/2009251170070499580)
 - 呪術廻戦「死滅回游 前編」주술회전 3기
 - 葬送のフリーレン2期 장송의 프리렌 2기
-- メダリスト2期 메달리스트 2기
+
+# 2026春
+- 黄泉ノツガイ[_](https://x.com/Digital_No_gada/status/2044398141533982815)
+- とんがり帽子のアトリエ
+- カナン様はあくっまでチョロい
+- 大きい女の子は好きですか？
+- インゴクダンチ
+- 姫騎士は蛮族の嫁
