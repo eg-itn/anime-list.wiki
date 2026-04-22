@@ -497,8 +497,7 @@ NieR:Automata Ver1.1a
 
 # 2026春
 - 黄泉ノツガイ[_](https://x.com/Digital_No_gada/status/2044398141533982815)
-- とんがり帽子のアトリエ
-- カナン様はあくっまでチョロい
-- 大きい女の子は好きですか？
+- とんがり帽子のアトリエ[_](https://x.com/Digital_No_gada/status/2044784050506981519)
+- カナン様はあくっまでチョロい[_](https://x.com/Digital_No_gada/status/2046962451678470394)
 - インゴクダンチ
 - 姫騎士は蛮族の嫁
