@@ -500,4 +500,4 @@ NieR:Automata Ver1.1a
 - とんがり帽子のアトリエ[_](https://x.com/Digital_No_gada/status/2044784050506981519)
 - カナン様はあくっまでチョロい[_](https://x.com/Digital_No_gada/status/2046962451678470394)
 - インゴクダンチ
-- 姫騎士は蛮族の嫁
+- 姫騎士は蛮族の嫁[_](https://x.com/Digital_No_gada/status/2050942776125411628)
