@@ -500,3 +500,4 @@ NieR:Automata Ver1.1a
 
 # 2026夏
 - 逃げ上手の若君 2期[_](https://x.com/Digital_No_gada/status/2079926210524770728)
+- 鉄鍋のジャン 철냄비짱[_](https://x.com/Digital_No_gada/status/2081373981870043547)
